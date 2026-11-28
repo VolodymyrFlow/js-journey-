@@ -1,138 +1,50 @@
-# JavaScript Learning Journey
+# JavaScript Shopping Cart Examples
 
-## Coding Session 1
-Session 1 completed.
+Two small shopping-cart implementations: a vanilla JavaScript version with browser persistence and a separate React version. They demonstrate DOM updates, event handlers, array operations, and state management.
 
-Built my first deployed website using:
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+## Tech Stack
 
-## Coding Session 2
-Practicing JavaScript DOM manipulation.
+HTML, CSS, JavaScript, localStorage; React 19 and Vite 8 for the separate React example.
 
-Features:
-- Toggle box
-- Change button text
-- Hover effect
-- Change color interaction
+## Features
 
-# Coding Session 3
-Practicing JavaScript shopping cart functionality.
+### Vanilla JavaScript — repository root
 
-Features:
-- Add product to cart
-- Remove product from cart
-- Dynamic cart rendering
-- Cart counter update
-- Basic cart styling
+- Add products and group repeated additions by quantity.
+- Increase or decrease quantities, remove products, and clear the cart.
+- Calculate the total from prices and quantities.
+- Open and close a cart modal.
+- Save the cart in localStorage.
 
-## Coding Session 4
-Practicing CSS Flexbox layout.
+### React — `cd react-app/`
 
-Features:
-- Navbar layout with Flexbox
-- Sidebar and content structure
-- Flexbox alignment (justify-content, align-items)
-- Gap spacing
-- flex-grow usage
-- Basic page styling 
+- Add predefined products and remove individual cart entries.
+- Display the running total using React state.
+- Keep cart data in memory for the current page session.
 
-## Coding Session 5
+## Run Locally
 
-- Implemented shopping cart logic
-- Added product array with objects
-- Calculated total price
-- Implemented remove last product
-- Displayed cart items in HTML
-- Added remove specific product functionality
+For the vanilla JavaScript example, open the root `index.html` in a browser.
 
-## Coding Session 6
-Practicing JavaScript random generator and DOM interaction.
+For the React example, use Node.js 22.12+ and npm:
 
-Features:
-- Random motivation quote generator
-- Button click event
-- JavaScript array usage
-- Random index generation
-- Fade-in text animation
-- Dynamic background color change
+```bash
+cd "cd react-app"
+npm install
+npm run dev
+```
 
-## Coding Session 7
-Practicing JavaScript shopping cart quantity control and DOM updates.
+Open the address printed by Vite. The directory is literally named `cd react-app`, so keep the quotes.
 
-Features:
-- Product quantity property
-- Increase quantity button
-- Decrease quantity button
-- Prevent quantity going below 1
-- Dynamic cart re-render
-- Automatic total price recalculation
+## Checks
 
-## Developer Dictionary
+From `cd react-app/`:
 
-- render — display something on the screen
-- update — refresh or change data
-- state — current data of the application
-- add — add something
-- remove — delete something
-- increase — increase a value
-- decrease — decrease a value
-- fetch — get data from a server
-- handle — process an event or action
-- index — position of an element in an array
+```bash
+npm run lint
+npm run build
+```
 
-## Coding Session 8
+## Notes
 
-* Built full shopping cart logic (add / plus / minus / remove)
-* Implemented cart state with array of objects
-* Added dynamic rendering to DOM
-* Calculated total price with qty
-* Connected buttons using dataset
-* Added localStorage (cart persists after reload)
-* Implemented Clear Cart feature
-* Built modal cart (open / close)
-* Synced modal with main cart
-
-## Coding Session 9
-
-* Built modal cart (open / close with overlay)
-* Fixed UI structure (removed duplicate IDs)
-* Improved cart rendering inside modal
-* Added Clear Cart functionality
-* Connected modal with cart state
-* Implemented localStorage (persist after reload)
-* Practiced find() vs filter()
-* Worked with DOM updates and event handling
-
-## Coding Session 10
-
-* Started learning React (first session)
-* Understood useState (state management)
-* Built counter (increment / decrement / reset)
-* Created cart logic (add items to array)
-* Rendered list using map()
-* Implemented remove item (filter)
-* Calculated total price dynamically
-* Added Clear Cart functionality
-* Practiced working with objects in array
-* Understood React mindset (change data → UI updates)
-
-## What I understood
-
-* React works with data, not direct DOM manipulation
-* useState stores and updates data
-* UI re-renders automatically after state change
-* map() is used to display lists
-* filter() is used to remove items
-* Spread operator (...) creates new arrays (important in React)
-
-## Next Steps
-
-* Add quantity system (qty per item)
-* Add decrease button (-1 instead of delete)
-* Prevent duplicate items (merge logic)
-* Improve UI (layout / styling)
-* Build more complex components
-
+Both examples use fixed sample products. Neither includes checkout, payments, or a backend.
